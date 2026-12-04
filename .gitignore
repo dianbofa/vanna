@@ -1,6 +1,6 @@
 build
 **.egg-info
-venn
+.venv/
 .DS_Store
 tests/__pycache__
 __pycache__/
@@ -26,3 +26,5 @@ frontends/**/static/
 frontends/**/.storybook-static/
 frontends/**/package-lock.json
 frontends/**/.mypy_cache/
+
+!data/demo.sqlite
